@@ -1,0 +1,33 @@
+{
+  "name": "statementpulse-x402",
+  "version": "1.0.0",
+  "description": "Deterministic Multi-Format Bank Statement Normalizer (CSV, OFX, QBO, QIF, MT940, ISO 20022 camt.053), Invoice Reconciliation & Double-Entry Ledger Export API via Base USDC x402 & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "statementpulse-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "bank-statement",
+    "ofx",
+    "qbo",
+    "mt940",
+    "camt053",
+    "reconciliation",
+    "accounting",
+    "bookkeeping",
+    "ai-agent",
+    "mcp",
+    "x402",
+    "usdc"
+  ],
+  "author": "Gewenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
