@@ -1,4 +1,6 @@
 # StatementPulse x402 · Bank Statement Normalizer, Reconciler & Ledger Exporter
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-statementpulse-x402-4aa1a2da/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-statementpulse-x402-4aa1a2da)
+
 
 Deterministic multi-format bank statement normalizer (CSV, OFX, QBO, QIF, SWIFT MT940, ISO 20022 camt.053), 3-pass invoice/PSP payout reconciler, and balanced double-entry / OFX v2 / QBO exporter via Base USDC x402 & MCP.
 
